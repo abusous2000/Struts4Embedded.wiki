@@ -22,9 +22,7 @@ It should be *noted* that these use cases could be easily modified or extended t
 
 ![MP3Player with TM32F7 Architectural Overview](https://raw.githubusercontent.com/abusous2000/MP3PlayerUsingSTM32F7/master/docs/STM32F769i-MP3Player.png)
 **[Click here](https://github.com/abusous2000/MP3PlayerUsingSTM32F7raw/master/docs/STM32F769i-MP3Player.pdf)** for High Resolution Diagram in PDF
-
 This architectural diagram for the MP3 Player use case with STM32F769i board. Please pay attention to the sequenced steps; and from there you should be able to trace the system & have a good overview.
-
 *Struts4Embedded* framework is based on [actions & events](https://github.com/abusous2000/Struts4Embedded/blob/master/source/Struts4Embedded/Threads/ActionEventsThd.h#L27) that are statically [predefined](https://github.com/abusous2000/Struts4Embedded/blob/master/source/ActionEvents/ActionEvents.c#L157) for each use case (or project). Those actions & events could be [triggered/invoked](https://github.com/abusous2000/Struts4Embedded/blob/master/source/Controls/ButtonsLEDs/ButtonLEDs.c#L17) by sending events to a queue (mailbox), and worker thread(s) [consume and execute](https://github.com/abusous2000/Struts4Embedded/blob/master/source/ActionEvents/ActionEvents.c#L39) those predefined actions. This is very similar to the *[command pattern](https://en.wikipedia.org/wiki/Command_pattern)* where the senders and the consumers are decoupled. For more details, pay attention in *[./source/ActionEvents](https://github.com/abusous2000/Struts4Embedded/tree/master/source/ActionEvents)* folder per each project use case. The code is very easy to follow. The core of the architecture is very ease to follow in this file *[./source/Struts4Embedded/Threads/ActionEventsThd.c](https://github.com/abusous2000/Struts4Embedded/blob/master/source/Struts4Embedded/Threads/ActionEventsThd.c)*
 
 # Supported Boards
@@ -48,6 +46,7 @@ The framework was tested using the following development boards: STM32F407 Disco
 - If you test with either STM32F407VET6 Blackboard, Seeed Arch Max 1.1 or STM32F407 Discovery boards, then use the relevant board files provided here in *[./make/make/backup/](https://github.com/abusous2000/Struts4Embedded/tree/master/make/backup)* folder; it contain the the board files that were used. 
 - Every project was compiled & tested with C++ & STL Templates as well. However, please note the size of C++ binaries shall increase by at least 300k, and your RAM usage increases as well. The make files, used different links, and if you get a link error, you can copy them from *[./make/make/backup/](https://github.com/abusous2000/Struts4Embedded/tree/master/make/backup)*. I recommend copying all _./Struts4Embedded/make/*.ld_ files to *ChibiOS/os/common/startup/ARMCMx/compilers/GCC/ld*
 
+Please note that above setup instructions are the defaults defined in make, header and configuration files. They are not written in stone; therefore if you don't like them please be free to change.
 # Licencing
 Basically Apache 2.0 has been adopted, therefore please be free to use as you see fit and I shall welcome your critical feedback. I hope this framework will help others in speeding up the development process using a tested & well designed framework. Therefore please be free to use and upgrade as you see fit.
 
