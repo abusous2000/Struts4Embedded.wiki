@@ -18,7 +18,7 @@ In this release, *three IOT use cases* were provided as a proof of concepts to h
 3. the [3rd use case](https://github.com/abusous2000/Struts4EmbeddedMPU6050) demonstrates reading MPU6050 accelerometer & gyro values and plotting them onto a Node-Red UI Dashboard.
 
 It should be noted; that all three use case:
-- were demonstrated using FATFS (w/ SDIO and SPI), ADC; GPT, 5-Button JoyStick, SSD1306 OLED (via I2C), I2S, SAI in a reusable helper modules; that you can include/exclude as you see fit. See *[./source](https://github.com/abusous2000/Struts4Embedded/source)* folder for details
+- were demonstrated using FATFS (w/ SDIO and SPI), ADC; GPT, 5-Button JoyStick, SSD1306 OLED (via I2C), I2S, SAI in a [reusable helper modules](https://github.com/abusous2000/Struts4Embedded/tree/master/source/MQTTClient); that you can [include/exclude](https://github.com/abusous2000/Struts4Embedded/blob/master/cfg/stm32f407_discovery/Strust4EmbeddedConf.h#L27) as you see fit. See *[./source](https://github.com/abusous2000/Struts4Embedded/tree/master/source)* folder for details
 - easily any of use cases could be modified/extended to fit other embedded projects. 
 
 # Architectural Overview
