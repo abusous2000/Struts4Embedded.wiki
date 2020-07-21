@@ -11,7 +11,7 @@
 # Brief Description
 **[Struts4Embedded (S4E)](https://github.com/abusous2000/Struts4Embedded)** is a *MVC framework* designed for embedded systems; it mimics Java's **[Struts 1.0](https://en.wikipedia.org/wiki/Apache_Struts_1)** that was popular 18+ years ago. Basically it's a pattern that decouples the model (data structure) from your view (UI); and all are decoupled from the controller (business logic), which often results in projects that are *faster to market, easy to manage, maintain & scale*. For now, S4E is coupled to **[ChibiOS RTOS](https://www.chibios.org/)** only; therefore if it is of independent any 3rd party libraries (i.e LWIP, MQTT, FATFS, ..etc).
  
-# Use Cases (Proof of Concepts)
+# Proof of Concepts (Tested Use Cases)
 In this release, *three IOT use cases* were provided as a proof of concepts to help developers get started:-
 1. The [1st use case](https://github.com/abusous2000/Struts4Embedded) reads POT values and sends them as JSON messages (via MQTT broker) to a Node-Red instance where the data is displayed on the UI Dashboard. Once messages reaches Node-Red, they could be rerouted to AWS IOT, or persisted to data stores (i.e. ElasticSearch, DynamoDB, & SQLLite3 were demonstrated). Commands to the embedded application could be sent from UI Dashboard (or AWS IOT) via JSON messages routed via MQTT broker.
 2. the [2nd use case](https://github.com/abusous2000/MP3PlayerUsingSTM32F7) demonstrates controlling and monitoring the state of a MP3 Player from a Node-Red's UI Dashboard; and if *ESP8266 (WiFi Module)* is attached to STM32F769i, it could be controlled as well via RESTful Web Service (web server) hosted on ESP8266. Also a GUI was built to control the player using *uGFX library* (based on V2.7 with slight modification) with ST32F746 & STM32F769i boards. **[Click here](https://youtu.be/VAiZSbqR4mY)** to view a demo.
@@ -19,7 +19,7 @@ In this release, *three IOT use cases* were provided as a proof of concepts to h
 
 It should be noted; that all three use case:
 - were demonstrated using FATFS (w/ SDIO and SPI), ADC; GPT, 5-Button JoyStick, SSD1306 OLED (via I2C), I2S, SAI in a [reusable helper modules](https://github.com/abusous2000/Struts4Embedded/tree/master/source/MQTTClient); that you can [include/exclude](https://github.com/abusous2000/Struts4Embedded/blob/master/cfg/stm32f407_discovery/Strust4EmbeddedConf.h#L27) as you see fit. See *[./source](https://github.com/abusous2000/Struts4Embedded/tree/master/source)* folder for details
-- easily any of use cases could be modified/extended to fit other embedded projects. 
+- easily any of the use cases could be modified/extended to fit other embedded projects. 
 
 # Architectural Overview
 
