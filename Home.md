@@ -1,5 +1,5 @@
 [![Watch demo](https://img.youtube.com/vi/VAiZSbqR4mY/0.jpg)](https://youtu.be/VAiZSbqR4mY)
-<iframe width="560" height="315" src="https://www.youtube.com/embed/VAiZSbqR4mY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 - [Brief Description](#Brief-Description)
 - [Use Cases (Proof of Concepts)](##use-cases-proof-of-concepts)
 - [Architectural Overview](#Architectural-Overview)
