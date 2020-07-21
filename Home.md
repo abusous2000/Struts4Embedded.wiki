@@ -9,7 +9,7 @@
 - [About Me](#About-Me)
 
 # Brief Description
-**[Struts4Embedded (S4E)](https://github.com/abusous2000/Struts4Embedded)** is a *MVC framework* designed for embedded systems; it mimics Java's **[Struts 1.0](https://en.wikipedia.org/wiki/Apache_Struts_1)** that was popular 18+ years ago. Basically it's a pattern that decouples the model (data structure) from your view (UI); and all are decoupled from the controller (business logic), which often results in projects that are *easy to manage, maintain & scale*. For now, S4E is coupled to **[ChibiOS RTOS](https://www.chibios.org/)** only; therefore if it is independent any 3rd pary library or framework (i.e LWIP, MQTT, FATFS, ..etc).
+**[Struts4Embedded (S4E)](https://github.com/abusous2000/Struts4Embedded)** is a *MVC framework* designed for embedded systems; it mimics Java's **[Struts 1.0](https://en.wikipedia.org/wiki/Apache_Struts_1)** that was popular 18+ years ago. Basically it's a pattern that decouples the model (data structure) from your view (UI); and all are decoupled from the controller (business logic), which often results in projects that are *faster to market, easy to manage, maintain & scale*. For now, S4E is coupled to **[ChibiOS RTOS](https://www.chibios.org/)** only; therefore if it is independent any 3rd pary library or framework (i.e LWIP, MQTT, FATFS, ..etc).
  
 # Use Cases (Proof of Concepts)
 In this release, *three IOT use cases* were provided as a proof of concepts to help developers get started:-
@@ -18,7 +18,7 @@ In this release, *three IOT use cases* were provided as a proof of concepts to h
 3. the [3rd use case](https://github.com/abusous2000/Struts4EmbeddedMPU6050) demonstrates reading MPU6050 accelerometer & gyro values and plotting them onto a Node-Red UI Dashboard.
 
 It should be noted; that all three use case:
-- were demonstrated using FATFS (w/ SDIO and SPI), ADC; GPT, 5-Button JoyStick, SSD1306 OLED (via I2C), I2S, SAI in a reusable helper modules; that you can include/exclude as you see fit.
+- were demonstrated using FATFS (w/ SDIO and SPI), ADC; GPT, 5-Button JoyStick, SSD1306 OLED (via I2C), I2S, SAI in a reusable helper modules; that you can include/exclude as you see fit. See *[./source](https://github.com/abusous2000/Struts4Embedded/source)* folder for details
 - easily any of use cases could be modified/extended to fit other embedded projects. 
 
 # Architectural Overview
