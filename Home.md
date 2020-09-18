@@ -19,6 +19,7 @@ In this release, *three IOT use cases* were provided as a proof of concepts to h
 
 It should be noted; that all three use case:
 - were demonstrated using FATFS (w/ SDIO and SPI), ADC; GPT, 5-Button JoyStick, SSD1306 OLED (via I2C), I2S, SAI in a [reusable helper modules](https://github.com/abusous2000/Struts4Embedded/tree/master/source/MQTTClient); that you can [include/exclude](https://github.com/abusous2000/Struts4Embedded/blob/master/cfg/stm32f407_discovery/Strust4EmbeddedConf.h#L27) as you see fit. See *[./source](https://github.com/abusous2000/Struts4Embedded/tree/master/source)* folder for details
+- Also demonstrated, how to send S4E wireless control signals (via *[FlySky-i6s](https://github.com/abusous2000/Struts4Embedded/tree/master/source/Controls/PPMFrameDecoder)* RC or vial *[eByte Lora](https://github.com/abusous2000/Struts4Embedded/tree/master/source/Controls/eByteLora)*). 
 - easily any of the use cases could be modified/extended to fit other embedded projects. 
 
 # Architectural Overview
